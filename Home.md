@@ -1,6 +1,6 @@
 # HC Garden Documentation
 
-Welcome to the HC Garden wiki :)
+Welcome to the HC Garden wiki! Here you will find the repository of documentation for the app :D
 
 ## Introduction
 
@@ -19,7 +19,17 @@ Dart: https://dart.dev/tutorials
     - Data Keys
     - Scroll Managemment (Scroll controllers)
 - Images (CustomImage widget)
-- 
+- Themes (Dark mode)
+
+### Pages
+- Explore
+    - Explore Header
+    - EntityListPage Widget
+    - EntityDetailsPage Widget
+    - TrailDetailsPage Widget
+    - Location Overview Page
+- Historical Photos
+- About
 
 ### Miscellaneous
 - Flutter Tips

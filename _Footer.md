@@ -1,3 +1,1 @@
-
-***
-Copyright Tan Teong Seng
+Copyright &copy; Tan Teong Seng

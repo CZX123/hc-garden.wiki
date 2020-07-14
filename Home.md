@@ -1,6 +1,6 @@
 # HC Garden Documentation
 
-Welcome to the HC Garden wiki! Here you will find the repository of documentation for the app :D
+Welcome to the HC Garden wiki! Here you will find the documentation repository for the app :D
 
 ## Introduction
 
@@ -16,10 +16,9 @@ Dart: https://dart.dev/tutorials
 - Animations (General, Gesture-based)
 - Navigation (AppNotifier widget)
     - Navigation Stack
-    - Data Keys
     - Scroll Managemment (Scroll controllers)
 - Images (CustomImage widget)
-- Themes (Dark mode)
+- [Themes (Dark mode)](concepts/Dark-Mode.md)
 
 ### Pages
 - Explore
@@ -31,6 +30,29 @@ Dart: https://dart.dev/tutorials
 - Historical Photos
 - About
 
+### Components
+- Bottom Sheet
+- Maps
+    - Markers
+    - Zoom View Movement
+    - Adjustment for Bottom Sheet
+    - Map Type
+- Bottom Bar
+    - Navigation Bar
+    - Search Bar
+        - Appearance & Design
+        - Sorting & Filtering
+    - Breadcrumb Navigation (Navigation history)
+- Drawers
+    - Left Drawer
+    - Right Drawer
+- Image Gallery (for Entities)
+- Onboarding
+
+### Data Management
+- Data Keys
+- Structure & Hierarchy (of Firebase data)
+    - Data Objects
+
 ### Miscellaneous
 - Flutter Tips
-
